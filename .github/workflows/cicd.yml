@@ -50,8 +50,8 @@ jobs:
         run: ls
       - name: step 3
         run: echo "Hello, job 4"
-<<<<<<< HEAD
-    deploy-render:
+
+  deploy-render:
     name: Deploy to Render
     needs: job-4
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
@@ -63,4 +63,3 @@ jobs:
         run: |
           curl --fail --silent --show-error \
             --request POST "$RENDER_DEPLOY_HOOK_URL"
->>>>>>> c5ad05b (Add Render deployment workflow)
